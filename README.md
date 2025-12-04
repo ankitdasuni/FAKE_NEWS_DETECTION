@@ -104,7 +104,7 @@ Access the application in your web browser by navigating to `http://localhost:50
 
 **Author**
 - Ankit Dasuni
-- If you have any questions or need further assistance, feel free to contact us at abhishekkanichery@gmail.com
+
 
 ---
 # FAKE_NEWS_DETECTION
